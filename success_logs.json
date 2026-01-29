@@ -1,0 +1,2690 @@
+[
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "U63WogOj",
+        "proxies": "10309"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "80010199",
+        "parkId": "80007838",
+        "sensorItem": "ZEahUy24",
+        "proxies": "10777"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "iTfULtr9",
+        "proxies": "10022"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "80010213",
+        "parkId": "80007944",
+        "sensorItem": "AfsR5lTz",
+        "proxies": "10955"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "fChwAmBC",
+        "proxies": "10590"
+    },
+    {
+        "xUser": "F46DE389",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "giIjuAsq",
+        "proxies": "10235"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "WUpEofIP",
+        "proxies": "10936"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "N8E/0Yuc",
+        "proxies": "10554"
+    },
+    {
+        "xUser": "C5865C8C",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "KZwNha6p",
+        "proxies": "10831"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "m9Ord5gv",
+        "proxies": "10808"
+    },
+    {
+        "xUser": "0A720D1F",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "UT5j8H5B",
+        "proxies": "10151"
+    },
+    {
+        "xUser": "EC0FB788",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "qZTJvhoK",
+        "proxies": "10441"
+    },
+    {
+        "xUser": "2250F118",
+        "facilityId": "80010213",
+        "parkId": "80007944",
+        "sensorItem": "cJRkS7Lq",
+        "proxies": "10558"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "U27afb1V",
+        "proxies": "10557"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "eHpnAZ03",
+        "proxies": "10441"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "V/74eCiz",
+        "proxies": "10309"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "s8nDLH9Z",
+        "proxies": "10674"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "RKdDnP6R",
+        "proxies": "10903"
+    },
+    {
+        "xUser": "D88AC8C7",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "rJEVQ75D",
+        "proxies": "10761"
+    },
+    {
+        "xUser": "E90275D8",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "GKrsBIHn",
+        "proxies": "10030"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010208",
+        "parkId": "80007944",
+        "sensorItem": "2bNe4ZbP",
+        "proxies": "10115"
+    },
+    {
+        "xUser": "3F31118F",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "dNpDHhgz",
+        "proxies": "10590"
+    },
+    {
+        "xUser": "998C1E38",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10136"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "AfsR5lTz",
+        "proxies": "10540"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "ekPhIFgk",
+        "proxies": "10008"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "fYmcDHED",
+        "proxies": "10429"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "QukUWTim",
+        "proxies": "10941"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "Gsj9SvS6",
+        "proxies": "10292"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "VwHCOalD",
+        "proxies": "10788"
+    },
+    {
+        "xUser": "A193417C",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "kiZYv/o9",
+        "proxies": "10302"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "nWbzO75k",
+        "proxies": "10553"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "fYmcDHED",
+        "proxies": "10848"
+    },
+    {
+        "xUser": "629B4897",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "B6cX/9js",
+        "proxies": "10025"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "spUytWcv",
+        "proxies": "10921"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "Gsj9SvS6",
+        "proxies": "10806"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "39d16mo7",
+        "proxies": "10761"
+    },
+    {
+        "xUser": "638FA2A4",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "T6D8drDl",
+        "proxies": "10837"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "KBXNOot6",
+        "proxies": "10605"
+    },
+    {
+        "xUser": "2250F118",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "nt8k3ECm",
+        "proxies": "10055"
+    },
+    {
+        "xUser": "EDAED4CA",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "kTzKnqq4",
+        "proxies": "10246"
+    },
+    {
+        "xUser": "A5E52E70",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "j8luMmyt",
+        "proxies": "10286"
+    },
+    {
+        "xUser": "EF68C80B",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "QmulhhfQ",
+        "proxies": "10951"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "hk9UVRud",
+        "proxies": "10637"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "KhPJX/CI",
+        "proxies": "10115"
+    },
+    {
+        "xUser": "56D656F5",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "ONhDZxmR",
+        "proxies": "10512"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "UpslHMbR",
+        "proxies": "10919"
+    },
+    {
+        "xUser": "E4AF8610",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "iJlddf+T",
+        "proxies": "10495"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "J2XX0ruc",
+        "proxies": "10106"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "bZJG3uLT",
+        "proxies": "10719"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "hk9UVRud",
+        "proxies": "10204"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "nyAa63bj",
+        "proxies": "10837"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "107785",
+        "parkId": "80007838",
+        "sensorItem": "CIZGTQAf",
+        "proxies": "10994"
+    },
+    {
+        "xUser": "EDAED4CA",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "R3Qs3ibQ",
+        "proxies": "10291"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "o+/etIuB",
+        "proxies": "10311"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "x5yOiTDT",
+        "proxies": "10781"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "r05CF7me",
+        "proxies": "10999"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "eHpnAZ03",
+        "proxies": "10098"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "wPK8gmWL",
+        "proxies": "10414"
+    },
+    {
+        "xUser": "E17E4BC6",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "FKyYriQQ",
+        "proxies": "10915"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "giIjuAsq",
+        "proxies": "10959"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "IHoGEAwD",
+        "proxies": "10228"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "Rl9syS/e",
+        "proxies": "10646"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "bTRaAwOi",
+        "proxies": "10783"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "eTHNrp3K",
+        "proxies": "10083"
+    },
+    {
+        "xUser": "3AA7B011",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "lPahxLb5",
+        "proxies": "10902"
+    },
+    {
+        "xUser": "79E93985",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "SeRjRCgB",
+        "proxies": "10987"
+    },
+    {
+        "xUser": "EF68C80B",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "p8xxNRhB",
+        "proxies": "10920"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "I55Yp6rf",
+        "proxies": "10354"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "BAbvOZh1",
+        "proxies": "10076"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "t+8kjE6k",
+        "proxies": "10973"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "JPFOCuJb",
+        "proxies": "10429"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "ihCFd9/n",
+        "proxies": "10327"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "POFipx89",
+        "proxies": "10380"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "80010213",
+        "parkId": "80007944",
+        "sensorItem": "Po/ixOx/",
+        "proxies": "10596"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "tBuzAZy8",
+        "proxies": "10093"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "FoM0SJBK",
+        "proxies": "10701"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "z9sTo2Pn",
+        "proxies": "10525"
+    },
+    {
+        "xUser": "56D656F5",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "bG9KmKb5",
+        "proxies": "10275"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "dNpDHhgz",
+        "proxies": "10807"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "xu04RfMl",
+        "proxies": "10783"
+    },
+    {
+        "xUser": "56D656F5",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "XKv5hcC3",
+        "proxies": "10114"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "xudFDVd0",
+        "proxies": "10455"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "HvgoESe4",
+        "proxies": "10231"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "KSQZqQZp",
+        "proxies": "10743"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "EAq/7Wyb",
+        "proxies": "10902"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "HRlB6caC",
+        "proxies": "10511"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "kiZYv/o9",
+        "proxies": "10526"
+    },
+    {
+        "xUser": "A5E52E70",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "l6vpnkVR",
+        "proxies": "10479"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "wZsHLf37",
+        "proxies": "10585"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "qWJOQMjw",
+        "proxies": "10362"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "yohVIHpr",
+        "proxies": "10358"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "MZn/RYGU",
+        "proxies": "10496"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "DhtlAapU",
+        "proxies": "10362"
+    },
+    {
+        "xUser": "376AF522",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "s9p2hjgC",
+        "proxies": "10430"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "hiAwDJPX",
+        "proxies": "10056"
+    },
+    {
+        "xUser": "3F31118F",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "LXDAz5GZ",
+        "proxies": "10547"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "AXUDJtoT",
+        "proxies": "10827"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "JPFOCuJb",
+        "proxies": "10170"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "29ud8DBx",
+        "proxies": "10847"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "rQwkU8Zp",
+        "proxies": "10891"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "KxTkdA9f",
+        "proxies": "10161"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "fm7NGWwt",
+        "proxies": "10283"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "p8xxNRhB",
+        "proxies": "10220"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "qmiwRus3",
+        "proxies": "10692"
+    },
+    {
+        "xUser": "C5865C8C",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "QukUWTim",
+        "proxies": "10190"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "PqLMsaFi",
+        "proxies": "10589"
+    },
+    {
+        "xUser": "3F31118F",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "wK+yqflj",
+        "proxies": "10733"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "yH9xKWhr",
+        "proxies": "10707"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "e79JzM+k",
+        "proxies": "10956"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "e79JzM+k",
+        "proxies": "10541"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "CIZGTQAf",
+        "proxies": "10719"
+    },
+    {
+        "xUser": "F46DE389",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "dtxIwYgo",
+        "proxies": "10582"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "zTl8VbP2",
+        "proxies": "10728"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "PH5RgtyZ",
+        "proxies": "10382"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "PH5RgtyZ",
+        "proxies": "10445"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "Brlvo1Fb",
+        "proxies": "10847"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "Ts3EhNTK",
+        "proxies": "10986"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10473"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "zGxdaRTN",
+        "proxies": "10505"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "oLegDPvN",
+        "proxies": "10177"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "NHaTgCxH",
+        "proxies": "10105"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "WLPyvfAJ",
+        "proxies": "10420"
+    },
+    {
+        "xUser": "3AA7B011",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "3/0UKjZ1",
+        "proxies": "10550"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "iJQZIygn",
+        "proxies": "10743"
+    },
+    {
+        "xUser": "998C1E38",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "0jJ8eb/t",
+        "proxies": "10582"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "i4S+pHw0",
+        "proxies": "10481"
+    },
+    {
+        "xUser": "D88AC8C7",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "3gQzwLch",
+        "proxies": "10795"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "KBXNOot6",
+        "proxies": "10798"
+    },
+    {
+        "xUser": "D88AC8C7",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "Anr0iKQ8",
+        "proxies": "10761"
+    },
+    {
+        "xUser": "D88AC8C7",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "zGxdaRTN",
+        "proxies": "10842"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "BvxpMTac",
+        "proxies": "10310"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "HwkP+xRP",
+        "proxies": "10536"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "aeSTlQNq",
+        "proxies": "10552"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "SUz76zeD",
+        "proxies": "10179"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "RUGHSZsu",
+        "proxies": "10588"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "3li3PXhz",
+        "proxies": "10646"
+    },
+    {
+        "xUser": "EDAED4CA",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "t+8kjE6k",
+        "proxies": "10810"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "Y0pbaXRx",
+        "proxies": "10976"
+    },
+    {
+        "xUser": "048A6F68",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "fkB5xGli",
+        "proxies": "10618"
+    },
+    {
+        "xUser": "E17E4BC6",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "mdEHnNkU",
+        "proxies": "10812"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "HvSTf5gk",
+        "proxies": "10630"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "80010213",
+        "parkId": "80007944",
+        "sensorItem": "TZly6KiX",
+        "proxies": "10509"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "FYCK+eL1",
+        "proxies": "10066"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "s9M/BB2H",
+        "proxies": "10462"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "eDp/lxO0",
+        "proxies": "10249"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "33zvmfGz",
+        "proxies": "10273"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "dJtCHdmh",
+        "proxies": "10382"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "FYCK+eL1",
+        "proxies": "10767"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "ct3GBA0a",
+        "proxies": "10682"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "bVcWOPYy",
+        "proxies": "10594"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "LEGWrsT5",
+        "proxies": "10564"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "y7NAF9Yh",
+        "proxies": "10796"
+    },
+    {
+        "xUser": "638FA2A4",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "SeRjRCgB",
+        "proxies": "10768"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "YVUZAa9B",
+        "proxies": "10235"
+    },
+    {
+        "xUser": "A193417C",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "T6D8drDl",
+        "proxies": "10514"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "tI5Bowm2",
+        "proxies": "10908"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "Q+7fkZ61",
+        "proxies": "10615"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "ktxuTP0h",
+        "proxies": "10969"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "UlQF84qY",
+        "proxies": "10674"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "bzclPRW5",
+        "proxies": "10012"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "bCNdE/jJ",
+        "proxies": "10238"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "CHQKnYwe",
+        "proxies": "10191"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "fPY/+s5w",
+        "proxies": "10914"
+    },
+    {
+        "xUser": "F46DE389",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "BjPUW1Bg",
+        "proxies": "10338"
+    },
+    {
+        "xUser": "C8DF79CB",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "2bNe4ZbP",
+        "proxies": "10631"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "1Eu/cQ3z",
+        "proxies": "10804"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "2ovx4oRo",
+        "proxies": "10902"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "u0cSBkqQ",
+        "proxies": "10421"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "qp17eeC7",
+        "proxies": "10789"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "qps4tRQ/",
+        "proxies": "10805"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "pZw5j5/b",
+        "proxies": "10372"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "I6xWc1iy",
+        "proxies": "10149"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "DlmIMN31",
+        "proxies": "10392"
+    },
+    {
+        "xUser": "A5E52E70",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "ZuY6DXdK",
+        "proxies": "10952"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "BcBmPIAP",
+        "proxies": "10193"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "giIjuAsq",
+        "proxies": "10506"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "U5luDBZQ",
+        "proxies": "10402"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "MVgu3UMR",
+        "proxies": "10049"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "fkB5xGli",
+        "proxies": "10016"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "ZegBWTZZ",
+        "proxies": "10683"
+    },
+    {
+        "xUser": "E90275D8",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "iTfULtr9",
+        "proxies": "10438"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "z9sTo2Pn",
+        "proxies": "10389"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10631"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "U27afb1V",
+        "proxies": "10333"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "fcYkaI8r",
+        "proxies": "10536"
+    },
+    {
+        "xUser": "EF68C80B",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "1YL9lkD7",
+        "proxies": "10592"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "3gQzwLch",
+        "proxies": "10829"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "knY6bomx",
+        "proxies": "10374"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "ht+PnPEF",
+        "proxies": "10066"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "cTsqZsKi",
+        "proxies": "10387"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "ZEahUy24",
+        "proxies": "10389"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "xL1z7WPS",
+        "proxies": "10281"
+    },
+    {
+        "xUser": "2D4DAF4E",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "ZcCpjbg9",
+        "proxies": "10847"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "aeSTlQNq",
+        "proxies": "10290"
+    },
+    {
+        "xUser": "79E93985",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "RgEcwN0D",
+        "proxies": "10759"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "PH5RgtyZ",
+        "proxies": "10540"
+    },
+    {
+        "xUser": "EC0FB788",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "Gsj9SvS6",
+        "proxies": "10378"
+    },
+    {
+        "xUser": "3AA7B011",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "t/t9YF66",
+        "proxies": "10707"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "xgszyJMl",
+        "proxies": "10845"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "ePOgmEFJ",
+        "proxies": "10493"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "AfsR5lTz",
+        "proxies": "10374"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "Ya3YzpTo",
+        "proxies": "10856"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "3iQfTOaH",
+        "proxies": "10100"
+    },
+    {
+        "xUser": "C5865C8C",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "G65UG7Pd",
+        "proxies": "10507"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "firxa5fT",
+        "proxies": "10643"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "tScTVrvb",
+        "proxies": "10036"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "QukUWTim",
+        "proxies": "10618"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "es1jWKba",
+        "proxies": "10036"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "xF/dXfA/",
+        "proxies": "10066"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "U5luDBZQ",
+        "proxies": "10090"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "knY6bomx",
+        "proxies": "10149"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "80010208",
+        "parkId": "80007944",
+        "sensorItem": "CgH9a/tm",
+        "proxies": "10979"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "mtWCNO/T",
+        "proxies": "10225"
+    },
+    {
+        "xUser": "A5E52E70",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "BCLY5SyE",
+        "proxies": "10683"
+    },
+    {
+        "xUser": "048A6F68",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "hK5XXFhJ",
+        "proxies": "10847"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "j3iLO4wd",
+        "proxies": "10950"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "hiAwDJPX",
+        "proxies": "10417"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "zTl8VbP2",
+        "proxies": "10264"
+    },
+    {
+        "xUser": "0A720D1F",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "xm2h58Tu",
+        "proxies": "10100"
+    },
+    {
+        "xUser": "629B4897",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "ZEahUy24",
+        "proxies": "10398"
+    },
+    {
+        "xUser": "C8DF79CB",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "NBNa5oGU",
+        "proxies": "10518"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "fcYkaI8r",
+        "proxies": "10600"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "fPY/+s5w",
+        "proxies": "10856"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "2Tq68yql",
+        "proxies": "10518"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "w3JKhwmN",
+        "proxies": "10803"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "SrUfpEPQ",
+        "proxies": "10934"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "lGVlhX/K",
+        "proxies": "10507"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10052"
+    },
+    {
+        "xUser": "C8DF79CB",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "cbAb6wbC",
+        "proxies": "10507"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "UCcUgzlK",
+        "proxies": "10389"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "jP+0dUdJ",
+        "proxies": "10416"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "TZly6KiX",
+        "proxies": "10474"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "BcBmPIAP",
+        "proxies": "10573"
+    },
+    {
+        "xUser": "998C1E38",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "nGcrPGfW",
+        "proxies": "10450"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "X86rmQKX",
+        "proxies": "10242"
+    },
+    {
+        "xUser": "E90275D8",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "SPsmaf+p",
+        "proxies": "10378"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "107785",
+        "parkId": "80007838",
+        "sensorItem": "t+8kjE6k",
+        "proxies": "10096"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "OFpUSFKc",
+        "proxies": "10290"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "O0lPw43s",
+        "proxies": "10727"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "ZcCpjbg9",
+        "proxies": "10523"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "gejFmRXJ",
+        "proxies": "10049"
+    },
+    {
+        "xUser": "79E93985",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "mVtumgbe",
+        "proxies": "10829"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "fkB5xGli",
+        "proxies": "10425"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "xu04RfMl",
+        "proxies": "10587"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "tI5Bowm2",
+        "proxies": "10841"
+    },
+    {
+        "xUser": "E17E4BC6",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "tERkoZJf",
+        "proxies": "10048"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "hAtvdSmH",
+        "proxies": "10941"
+    },
+    {
+        "xUser": "A193417C",
+        "facilityId": "412010036",
+        "parkId": "80007838",
+        "sensorItem": "3iQfTOaH",
+        "proxies": "10216"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "j3iLO4wd",
+        "proxies": "10911"
+    },
+    {
+        "xUser": "E4AF8610",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "lbTnF849",
+        "proxies": "10643"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "WUpEofIP",
+        "proxies": "10878"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "ht0Rj4Wi",
+        "proxies": "10820"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "107785",
+        "parkId": "80007838",
+        "sensorItem": "K8Uca98V",
+        "proxies": "10081"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "es1jWKba",
+        "proxies": "10221"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "KBXNOot6",
+        "proxies": "10643"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "firxa5fT",
+        "proxies": "10951"
+    },
+    {
+        "xUser": "998C1E38",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "Y0pbaXRx",
+        "proxies": "10853"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "B6cX/9js",
+        "proxies": "10308"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "PH5RgtyZ",
+        "proxies": "10555"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "eDp/lxO0",
+        "proxies": "10831"
+    },
+    {
+        "xUser": "A193417C",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "UE/d8VcL",
+        "proxies": "10542"
+    },
+    {
+        "xUser": "EDAED4CA",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "dGeO2T0m",
+        "proxies": "10387"
+    },
+    {
+        "xUser": "629B4897",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "Lw+qnUkN",
+        "proxies": "10146"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "a61Yr5jD",
+        "proxies": "10109"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "K2yWSEcd",
+        "proxies": "10476"
+    },
+    {
+        "xUser": "C5865C8C",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "Brlvo1Fb",
+        "proxies": "10707"
+    },
+    {
+        "xUser": "56D656F5",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "GnkjSwgQ",
+        "proxies": "10803"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "iTfULtr9",
+        "proxies": "10577"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "FqYIn8cd",
+        "proxies": "10759"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "0XYZgvfn",
+        "proxies": "10243"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "AWtlBioB",
+        "proxies": "10674"
+    },
+    {
+        "xUser": "8647C98F",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "SPsmaf+p",
+        "proxies": "10882"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "tXTzngfp",
+        "proxies": "10437"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "lKN8qMp+",
+        "proxies": "10442"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "JDGFf227",
+        "proxies": "10180"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "nselmrpq",
+        "proxies": "10640"
+    },
+    {
+        "xUser": "3AA7B011",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "1YL9lkD7",
+        "proxies": "10359"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "eOr0zXGQ",
+        "proxies": "10691"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "aift2YQQ",
+        "proxies": "10507"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "SCfHk1Qi",
+        "proxies": "10909"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "X8Qvoxiq",
+        "proxies": "10194"
+    },
+    {
+        "xUser": "E4AF8610",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "qps4tRQ/",
+        "proxies": "10458"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "3li3PXhz",
+        "proxies": "10701"
+    },
+    {
+        "xUser": "EF68C80B",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "hJYGtPEu",
+        "proxies": "10536"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "wV1OdU7v",
+        "proxies": "10260"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "g7XU4JT9",
+        "proxies": "10842"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "0p6CWzdB",
+        "proxies": "10600"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "YVUZAa9B",
+        "proxies": "10149"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10181"
+    },
+    {
+        "xUser": "559331A9",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "iWiie9yY",
+        "proxies": "10855"
+    },
+    {
+        "xUser": "3F31118F",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "hk9UVRud",
+        "proxies": "10100"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "80010208",
+        "parkId": "80007944",
+        "sensorItem": "U27afb1V",
+        "proxies": "10486"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "C5560YoO",
+        "proxies": "10304"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "snv6jIS0",
+        "proxies": "10701"
+    },
+    {
+        "xUser": "A38DADF6",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "p8xxNRhB",
+        "proxies": "10313"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "Xuy/aNVm",
+        "proxies": "10859"
+    },
+    {
+        "xUser": "A193417C",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "rJEVQ75D",
+        "proxies": "10036"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "StPLyYde",
+        "proxies": "10898"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "KgG6iMPQ",
+        "proxies": "10438"
+    },
+    {
+        "xUser": "629B4897",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "qWkwvPDp",
+        "proxies": "10507"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "mFVH76IB",
+        "proxies": "10845"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "AMe75NW6",
+        "proxies": "10867"
+    },
+    {
+        "xUser": "0A720D1F",
+        "facilityId": "62992",
+        "parkId": "80007838",
+        "sensorItem": "CzHqHs/6",
+        "proxies": "10281"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "MwrV4iGN",
+        "proxies": "10260"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010218",
+        "parkId": "80007998",
+        "sensorItem": "aeSTlQNq",
+        "proxies": "10533"
+    },
+    {
+        "xUser": "629B4897",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "r7p9T1/U",
+        "proxies": "10533"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "oZqnboF4",
+        "proxies": "10533"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "TYZVRDfT",
+        "proxies": "10775"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "UE/d8VcL",
+        "proxies": "10979"
+    },
+    {
+        "xUser": "F46DE389",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "nq/VeT9F",
+        "proxies": "10560"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "BCLY5SyE",
+        "proxies": "10491"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "20194",
+        "parkId": "80007838",
+        "sensorItem": "es1jWKba",
+        "proxies": "10058"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "i6B3Ygqo",
+        "proxies": "10951"
+    },
+    {
+        "xUser": "8F2BB751",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "FnSc5pDd",
+        "proxies": "10228"
+    },
+    {
+        "xUser": "ACCC2031",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "G1LO5GVH",
+        "proxies": "10394"
+    },
+    {
+        "xUser": "40A06A55",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "UCcUgzlK",
+        "proxies": "10778"
+    },
+    {
+        "xUser": "A5E52E70",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "DhtlAapU",
+        "proxies": "10542"
+    },
+    {
+        "xUser": "8F0FC9B8",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "firxa5fT",
+        "proxies": "10417"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "136550",
+        "parkId": "80007944",
+        "sensorItem": "UT5j8H5B",
+        "proxies": "10308"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "nPqUs9ZT",
+        "proxies": "10398"
+    },
+    {
+        "xUser": "BAF438ED",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "SCfHk1Qi",
+        "proxies": "10395"
+    },
+    {
+        "xUser": "638FA2A4",
+        "facilityId": "107785",
+        "parkId": "80007838",
+        "sensorItem": "VM+IikZn",
+        "proxies": "10185"
+    },
+    {
+        "xUser": "A1929BB1",
+        "facilityId": "80010208",
+        "parkId": "80007944",
+        "sensorItem": "KxTkdA9f",
+        "proxies": "10068"
+    },
+    {
+        "xUser": "79E93985",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "UpslHMbR",
+        "proxies": "10389"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "BcBmPIAP",
+        "proxies": "10052"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "vn6ME6PE",
+        "proxies": "10389"
+    },
+    {
+        "xUser": "CD012431",
+        "facilityId": "19497835",
+        "parkId": "80007838",
+        "sensorItem": "nselmrpq",
+        "proxies": "10542"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "EI2WAyOR",
+        "proxies": "10759"
+    },
+    {
+        "xUser": "C847AF2E",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "oZqnboF4",
+        "proxies": "10221"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "80010157",
+        "parkId": "80007823",
+        "sensorItem": "Dqdsd5RJ",
+        "proxies": "10547"
+    },
+    {
+        "xUser": "2250F118",
+        "facilityId": "80010182",
+        "parkId": "80007998",
+        "sensorItem": "bzclPRW5",
+        "proxies": "10951"
+    },
+    {
+        "xUser": "4A31B885",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "GDj9Z5Kn",
+        "proxies": "10826"
+    },
+    {
+        "xUser": "C8DF79CB",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "r7p9T1/U",
+        "proxies": "10333"
+    },
+    {
+        "xUser": "F312E592",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "ibLOZ1q+",
+        "proxies": "10364"
+    },
+    {
+        "xUser": "6C6CCBAF",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "iJlddf+T",
+        "proxies": "10243"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10233"
+    },
+    {
+        "xUser": "F34F4253",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "3/0UKjZ1",
+        "proxies": "10442"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "3hcMA5wK",
+        "proxies": "10632"
+    },
+    {
+        "xUser": "DAD3E0BF",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "AAVjj6CZ",
+        "proxies": "10909"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "giIjuAsq",
+        "proxies": "10957"
+    },
+    {
+        "xUser": "0A720D1F",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "LEGWrsT5",
+        "proxies": "10862"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "CIZGTQAf",
+        "proxies": "10359"
+    },
+    {
+        "xUser": "91C79730",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "qxuzAAM0",
+        "proxies": "10362"
+    },
+    {
+        "xUser": "0A720D1F",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "MVgu3UMR",
+        "proxies": "10775"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "412021364",
+        "parkId": "80007944",
+        "sensorItem": "Iklr3eyx",
+        "proxies": "10016"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "18904138",
+        "parkId": "80007998",
+        "sensorItem": "DEv082c9",
+        "proxies": "10582"
+    },
+    {
+        "xUser": "638FA2A4",
+        "facilityId": "80010152",
+        "parkId": "80007838",
+        "sensorItem": "eDp/lxO0",
+        "proxies": "10683"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "p8xxNRhB",
+        "proxies": "10461"
+    },
+    {
+        "xUser": "3EE389A1",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "KhPJX/CI",
+        "proxies": "10074"
+    },
+    {
+        "xUser": "E4AF8610",
+        "facilityId": "80010170",
+        "parkId": "80007944",
+        "sensorItem": "Lw+qnUkN",
+        "proxies": "10178"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "vk1APLLP",
+        "proxies": "10052"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "qxuzAAM0",
+        "proxies": "10972"
+    },
+    {
+        "xUser": "C5865C8C",
+        "facilityId": "16767263",
+        "parkId": "80007944",
+        "sensorItem": "ht+PnPEF",
+        "proxies": "10649"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "33zvmfGz",
+        "proxies": "10649"
+    },
+    {
+        "xUser": "098FC678",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "KxTkdA9f",
+        "proxies": "10327"
+    },
+    {
+        "xUser": "C8DF79CB",
+        "facilityId": "26068",
+        "parkId": "80007823",
+        "sensorItem": "StPLyYde",
+        "proxies": "10388"
+    },
+    {
+        "xUser": "58CA3E41",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "e79JzM+k",
+        "proxies": "10740"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "xgszyJMl",
+        "proxies": "10606"
+    },
+    {
+        "xUser": "79E93985",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "s9p2hjgC",
+        "proxies": "10861"
+    },
+    {
+        "xUser": "30ECC38B",
+        "facilityId": "80010210",
+        "parkId": "80007944",
+        "sensorItem": "PH5RgtyZ",
+        "proxies": "10384"
+    },
+    {
+        "xUser": "0757B192",
+        "facilityId": "18904172",
+        "parkId": "80007998",
+        "sensorItem": "j1asRdK6",
+        "proxies": "10793"
+    },
+    {
+        "xUser": "F5565627",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "YVUZAa9B",
+        "proxies": "10242"
+    },
+    {
+        "xUser": "3A6E913A",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "mfk1GTs7",
+        "proxies": "10091"
+    },
+    {
+        "xUser": "998C1E38",
+        "facilityId": "16491297",
+        "parkId": "80007944",
+        "sensorItem": "vn6ME6PE",
+        "proxies": "10924"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "IGxpcTWr",
+        "proxies": "10964"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "19263735",
+        "parkId": "80007998",
+        "sensorItem": "LZFAsyIC",
+        "proxies": "10466"
+    },
+    {
+        "xUser": "C1A51E8B",
+        "facilityId": "80010191",
+        "parkId": "80007838",
+        "sensorItem": "MgMWf4fF",
+        "proxies": "10369"
+    },
+    {
+        "xUser": "E0B55839",
+        "facilityId": "209857",
+        "parkId": "80007998",
+        "sensorItem": "JPFOCuJb",
+        "proxies": "10091"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "18375495",
+        "parkId": "80007838",
+        "sensorItem": "iJQZIygn",
+        "proxies": "10176"
+    },
+    {
+        "xUser": "C787542C",
+        "facilityId": "80010213",
+        "parkId": "80007944",
+        "sensorItem": "CIZGTQAf",
+        "proxies": "10018"
+    },
+    {
+        "xUser": "3CA5FBE3",
+        "facilityId": "80010129",
+        "parkId": "80007944",
+        "sensorItem": "Q571OJ6y",
+        "proxies": "10729"
+    },
+    {
+        "xUser": "00AF6EE3",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "LXDAz5GZ",
+        "proxies": "10690"
+    },
+    {
+        "xUser": "56D656F5",
+        "facilityId": "412010035",
+        "parkId": "80007944",
+        "sensorItem": "HhALpOLH",
+        "proxies": "10850"
+    },
+    {
+        "xUser": "EF68C80B",
+        "facilityId": "18269694",
+        "parkId": "80007838",
+        "sensorItem": "39d16mo7",
+        "proxies": "10319"
+    },
+    {
+        "xUser": "2911DE98",
+        "facilityId": "18665185",
+        "parkId": "80007823",
+        "sensorItem": "iTfULtr9",
+        "proxies": "10964"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "412430582",
+        "parkId": "80007823",
+        "sensorItem": "Ed0mZBoB",
+        "proxies": "10007"
+    },
+    {
+        "xUser": "3457CB40",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "tScTVrvb",
+        "proxies": "10407"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010123",
+        "parkId": "80007823",
+        "sensorItem": "Po/ixOx/",
+        "proxies": "10400"
+    },
+    {
+        "xUser": "BD9F5E3E",
+        "facilityId": "80010149",
+        "parkId": "80007944",
+        "sensorItem": "YraSDar1",
+        "proxies": "10823"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "B6cX/9js",
+        "proxies": "10690"
+    },
+    {
+        "xUser": "CCF37C35",
+        "facilityId": "80010193",
+        "parkId": "80007998",
+        "sensorItem": "JZVUYJWU",
+        "proxies": "10592"
+    },
+    {
+        "xUser": "ABE90126",
+        "facilityId": "80010162",
+        "parkId": "80007944",
+        "sensorItem": "SCfHk1Qi",
+        "proxies": "10512"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "80010173",
+        "parkId": "80007838",
+        "sensorItem": "LEGWrsT5",
+        "proxies": "10156"
+    },
+    {
+        "xUser": "8439CC89",
+        "facilityId": "19259335",
+        "parkId": "80007998",
+        "sensorItem": "j1asRdK6",
+        "proxies": "10341"
+    }
+]

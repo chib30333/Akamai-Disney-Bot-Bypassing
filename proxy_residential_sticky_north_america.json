@@ -1,0 +1,4002 @@
+[
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10000",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10001",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10002",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10003",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10004",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10005",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10006",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10007",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10008",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10009",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10010",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10011",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10012",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10013",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10014",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10015",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10016",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10017",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10018",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10019",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10020",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10021",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10022",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10023",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10024",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10025",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10026",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10027",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10028",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10029",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10030",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10031",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10032",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10033",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10034",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10035",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10036",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10037",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10038",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10039",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10040",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10041",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10042",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10043",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10044",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10045",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10046",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10047",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10048",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10049",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10050",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10051",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10052",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10053",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10054",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10055",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10056",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10057",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10058",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10059",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10060",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10061",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10062",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10063",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10064",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10065",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10066",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10067",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10068",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10069",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10070",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10071",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10072",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10073",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10074",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10075",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10076",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10077",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10078",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10079",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10080",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10081",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10082",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10083",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10084",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10085",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10086",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10087",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10088",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10089",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10090",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10091",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10092",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10093",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10094",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10095",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10096",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10097",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10098",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10099",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10100",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10101",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10102",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10103",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10104",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10105",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10106",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10107",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10108",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10109",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10110",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10111",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10112",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10113",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10114",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10115",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10116",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10117",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10118",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10119",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10120",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10121",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10122",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10123",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10124",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10125",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10126",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10127",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10128",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10129",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10130",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10131",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10132",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10133",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10134",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10135",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10136",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10137",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10138",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10139",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10140",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10141",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10142",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10143",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10144",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10145",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10146",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10147",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10148",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10149",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10150",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10151",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10152",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10153",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10154",
+        "time_zone": "America/Winnipeg"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10155",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10156",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10157",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10158",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10159",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10160",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10161",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10162",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10163",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10164",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10165",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10166",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10167",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10168",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10169",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10170",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10171",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10172",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10173",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10174",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10175",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10176",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10177",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10178",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10179",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10180",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10181",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10182",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10183",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10184",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10185",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10186",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10187",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10188",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10189",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10190",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10191",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10192",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10193",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10194",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10195",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10196",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10197",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10198",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10199",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10200",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10201",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10202",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10203",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10204",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10205",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10206",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10207",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10208",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10209",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10210",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10211",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10212",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10213",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10214",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10215",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10216",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10217",
+        "time_zone": "America/Regina"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10218",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10219",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10220",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10221",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10222",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10223",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10224",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10225",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10226",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10227",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10228",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10229",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10230",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10231",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10232",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10233",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10234",
+        "time_zone": "America/St_Johns"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10235",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10236",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10237",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10238",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10239",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10240",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10241",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10242",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10243",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10244",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10245",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10246",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10247",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10248",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10249",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10250",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10251",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10252",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10253",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10254",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10255",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10256",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10257",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10258",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10259",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10260",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10261",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10262",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10263",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10264",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10265",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10266",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10267",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10268",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10269",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10270",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10271",
+        "time_zone": "America/Kentucky"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10272",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10273",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10274",
+        "time_zone": "America/Winnipeg"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10275",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10276",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10277",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10278",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10279",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10280",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10281",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10282",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10283",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10284",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10285",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10286",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10287",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10288",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10289",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10290",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10291",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10292",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10293",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10294",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10295",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10296",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10297",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10298",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10299",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10300",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10301",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10302",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10303",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10304",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10305",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10306",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10307",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10308",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10309",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10310",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10311",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10312",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10313",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10314",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10315",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10316",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10317",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10318",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10319",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10320",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10321",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10322",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10323",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10324",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10325",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10326",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10327",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10328",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10329",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10330",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10331",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10332",
+        "time_zone": "America/Glace_Bay"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10333",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10334",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10335",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10336",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10337",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10338",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10339",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10340",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10341",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10342",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10343",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10344",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10345",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10346",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10347",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10348",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10349",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10350",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10351",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10352",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10353",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10354",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10355",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10356",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10357",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10358",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10359",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10360",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10361",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10362",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10363",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10364",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10365",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10366",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10367",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10368",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10369",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10370",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10371",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10372",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10373",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10374",
+        "time_zone": "America/Kentucky"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10375",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10376",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10377",
+        "time_zone": "America/Kentucky"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10378",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10379",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10380",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10381",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10382",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10383",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10384",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10385",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10386",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10387",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10388",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10389",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10390",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10391",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10392",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10393",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10394",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10395",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10396",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10397",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10398",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10399",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10400",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10401",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10402",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10403",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10404",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10405",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10406",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10407",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10408",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10409",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10410",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10411",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10412",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10413",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10414",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10415",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10416",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10417",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10418",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10419",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10420",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10421",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10422",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10423",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10424",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10425",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10426",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10427",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10428",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10429",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10430",
+        "time_zone": "America/Halifax"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10431",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10432",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10433",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10434",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10435",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10436",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10437",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10438",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10439",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10440",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10441",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10442",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10443",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10444",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10445",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10446",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10447",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10448",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10449",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10450",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10451",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10452",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10453",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10454",
+        "time_zone": "America/Halifax"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10455",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10456",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10457",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10458",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10459",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10460",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10461",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10462",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10463",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10464",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10465",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10466",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10467",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10468",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10469",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10470",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10471",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10472",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10473",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10474",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10475",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10476",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10477",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10478",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10479",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10480",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10481",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10482",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10483",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10484",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10485",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10486",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10487",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10488",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10489",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10490",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10491",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10492",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10493",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10494",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10495",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10496",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10497",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10498",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10499",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10500",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10501",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10502",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10503",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10504",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10505",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10506",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10507",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10508",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10509",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10510",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10511",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10512",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10513",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10514",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10515",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10516",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10517",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10518",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10519",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10520",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10521",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10522",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10523",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10524",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10525",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10526",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10527",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10528",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10529",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10530",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10531",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10532",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10533",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10534",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10535",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10536",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10537",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10538",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10539",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10540",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10541",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10542",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10543",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10544",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10545",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10546",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10547",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10548",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10549",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10550",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10551",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10552",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10553",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10554",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10555",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10556",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10557",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10558",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10559",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10560",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10561",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10562",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10563",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10564",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10565",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10566",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10567",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10568",
+        "time_zone": "America/Kentucky"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10569",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10570",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10571",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10572",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10573",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10574",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10575",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10576",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10577",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10578",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10579",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10580",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10581",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10582",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10583",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10584",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10585",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10586",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10587",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10588",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10589",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10590",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10591",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10592",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10593",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10594",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10595",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10596",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10597",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10598",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10599",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10600",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10601",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10602",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10603",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10604",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10605",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10606",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10607",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10608",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10609",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10610",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10611",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10612",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10613",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10614",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10615",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10616",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10617",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10618",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10619",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10620",
+        "time_zone": "America/Anchorage"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10621",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10622",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10623",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10624",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10625",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10626",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10627",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10628",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10629",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10630",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10631",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10632",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10633",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10634",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10635",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10636",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10637",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10638",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10639",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10640",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10641",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10642",
+        "time_zone": "America/Regina"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10643",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10644",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10645",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10646",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10647",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10648",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10649",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10650",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10651",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10652",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10653",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10654",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10655",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10656",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10657",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10658",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10659",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10660",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10661",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10662",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10663",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10664",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10665",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10666",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10667",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10668",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10669",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10670",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10671",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10672",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10673",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10674",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10675",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10676",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10677",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10678",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10679",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10680",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10681",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10682",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10683",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10684",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10685",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10686",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10687",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10688",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10689",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10690",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10691",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10692",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10693",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10694",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10695",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10696",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10697",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10698",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10699",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10700",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10701",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10702",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10703",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10704",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10705",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10706",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10707",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10708",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10709",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10710",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10711",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10712",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10713",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10714",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10715",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10716",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10717",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10718",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10719",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10720",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10721",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10722",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10723",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10724",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10725",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10726",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10727",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10728",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10729",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10730",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10731",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10732",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10733",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10734",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10735",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10736",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10737",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10738",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10739",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10740",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10741",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10742",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10743",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10744",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10745",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10746",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10747",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10748",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10749",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10750",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10751",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10752",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10753",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10754",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10755",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10756",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10757",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10758",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10759",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10760",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10761",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10762",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10763",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10764",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10765",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10766",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10767",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10768",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10769",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10770",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10771",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10772",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10773",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10774",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10775",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10776",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10777",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10778",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10779",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10780",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10781",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10782",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10783",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10784",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10785",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10786",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10787",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10788",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10789",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10790",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10791",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10792",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10793",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10794",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10795",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10796",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10797",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10798",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10799",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10800",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10801",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10802",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10803",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10804",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10805",
+        "time_zone": "America/Winnipeg"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10806",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10807",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10808",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10809",
+        "time_zone": "America/Halifax"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10810",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10811",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10812",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10813",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10814",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10815",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10816",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10817",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10818",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10819",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10820",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10821",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10822",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10823",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10824",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10825",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10826",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10827",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10828",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10829",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10830",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10831",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10832",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10833",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10834",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10835",
+        "time_zone": "America/Regina"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10836",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10837",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10838",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10839",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10840",
+        "time_zone": "America/Moncton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10841",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10842",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10843",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10844",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10845",
+        "time_zone": "America/Regina"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10846",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10847",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10848",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10849",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10850",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10851",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10852",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10853",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10854",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10855",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10856",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10857",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10858",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10859",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10860",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10861",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10862",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10863",
+        "time_zone": "America/Denver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10864",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10865",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10866",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10867",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10868",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10869",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10870",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10871",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10872",
+        "time_zone": "America/Boise"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10873",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10874",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10875",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10876",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10877",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10878",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10879",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10880",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10881",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10882",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10883",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10884",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10885",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10886",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10887",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10888",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10889",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10890",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10891",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10892",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10893",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10894",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10895",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10896",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10897",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10898",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10899",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10900",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10901",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10902",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10903",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10904",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10905",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10906",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10907",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10908",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10909",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10910",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10911",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10912",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10913",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10914",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10915",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10916",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10917",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10918",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10919",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10920",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10921",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10922",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10923",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10924",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10925",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10926",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10927",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10928",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10929",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10930",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10931",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10932",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10933",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10934",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10935",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10936",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10937",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10938",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10939",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10940",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10941",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10942",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10943",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10944",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10945",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10946",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10947",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10948",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10949",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10950",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10951",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10952",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10953",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10954",
+        "time_zone": "America/Kentucky"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10955",
+        "time_zone": "America/Vancouver"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10956",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10957",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10958",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10959",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10960",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10961",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10962",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10963",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10964",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10965",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10966",
+        "time_zone": "America/Edmonton"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10967",
+        "time_zone": "America/Indiana"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10968",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10969",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10970",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10971",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10972",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10973",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10974",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10975",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10976",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10977",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10978",
+        "time_zone": "America/Toronto"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10979",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10980",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10981",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10982",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10983",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10984",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10985",
+        "time_zone": "America/Anchorage"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10986",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10987",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10988",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10989",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10990",
+        "time_zone": "America/Regina"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10991",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10992",
+        "time_zone": "America/Chicago"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10993",
+        "time_zone": "America/Phoenix"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10994",
+        "time_zone": "America/Los_Angeles"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10995",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10996",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10997",
+        "time_zone": "America/Detroit"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10998",
+        "time_zone": "America/New_York"
+    },
+    {
+        "proxy": "YQMttBXqrjY9aiDQB5rm:fqos4dY6@pool.infatica.io:10999",
+        "time_zone": "America/Chicago"
+    }
+]
